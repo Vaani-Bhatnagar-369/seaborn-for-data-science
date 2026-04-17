@@ -4,7 +4,6 @@
 ![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Visualization-6A5ACD)
 ![EDA](https://img.shields.io/badge/Focus-EDA%20%7C%20Visualization-important)
 ![Status](https://img.shields.io/badge/Status-Production--Ready-success)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 > 🚀 A **highly structured, deeply practical, and industry-grade repository** to master **Seaborn for Data Science**, focused on **Exploratory Data Analysis (EDA), statistical thinking, and professional visualization practices**.
 
